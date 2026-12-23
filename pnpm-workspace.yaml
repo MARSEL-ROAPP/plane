@@ -114,7 +114,7 @@ catalog:
   "helmet": "^7.1.0"
   "highlight.js": "^11.8.0"
   "husky": "9.1.7"
-  "i18next": "25.10.9"
+  "i18next": "26.3.4"
   "i18next-icu": "2.4.3"
   "i18next-resources-to-backend": "1.2.1"
   "ioredis": "5.7.0"
@@ -160,7 +160,7 @@ catalog:
   "remark-stringify": "^11.0.0"
   # 2.18.0 fixes GHSA-cv27-6wvh-8x7j, GHSA-x3q4-9hxx-gx8m and GHSA-374f-7chj-9948 but
   # adds an iframe-fallback stack overflow (GHSA-c9rx-x947-fp3h) that 2.18.1 fixes.
-  "sanitize-html": "2.18.1"
+  "sanitize-html": "2.18.2"
   "serve": "14.2.5"
   "sharp": "^0.35.5"
   "smooth-scroll-into-view-if-needed": "^2.0.2"
@@ -178,7 +178,7 @@ catalog:
   "uuid": "14.0.0"
   # No patched 8.0.x for CVE-2026-112942 / GHSA-587h-7wmj-h5pm (bundled launch-editor
   # command injection); fixed lines are 8.1.6, 8.2.4 and 8.3.3.
-  "vite": "8.2.4"
+  "vite": "8.2.6"
   "vite-tsconfig-paths": "^5.1.4"
   "vitest": "^4.1.12"
   "winston": "^3.17.0"
